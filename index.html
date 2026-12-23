@@ -375,7 +375,7 @@ The main topic of this research is to better understand what a single institutio
 </div></section>
 
 <!-- ================= SOURCES ================= -->
-<!-- [EDIT TEXT] The words in this section are plain HTML below. Edit them freely and keep the <tags>. -->
+<!-- [EDIT TEXT] The words in this section are plain HTML below. -->
 <section id="sources"><div class="wrap">
   <div class="kicker">Who holds what</div>
   <h2>Inside Toronto, and outside it</h2>
@@ -391,30 +391,12 @@ The main topic of this research is to better understand what a single institutio
 <!-- [EDIT TEXT] The words in this section are plain HTML below. Edit them freely and keep the <tags>. -->
 <section id="notes"><div class="wrap">
   <div class="kicker">Conclusion</div>
+  <h2>Findings - Summary</h2>
+  	Views only measure interest in an approximate manner. They count downloads and page opens, including bots, classroom links, and search-engine traffic, so they show attention, not reading. Inconsistent metadata also limits the work: 11.8% of the University items and 1.4% of the other items lack a usable year, and language and subject labels vary by uploader. Another major limitation in the University of Toronto data is that out of the 1,286 items, 398 also carry a University of Ottawa tag. Of these, 317 also carry “kellylibrary” but not “robarts” tags. After further investigation, I realized that my script is only searching by collection, and does not restrict by contributor. The first CSV file contains the items from the University of Toronto’s collection, and the second searches for all other collections, as well as excluding the keyword “university” altogether. On the Internet Archive, items can have multiple tags, notably in the Collection section. The Contributor section is a separate category that I did not search for, as the plan was to analyze what was in each collection rather than investigate where each item came from originally. Because of this, there are some items that have multiple tags alongside “university_of_toronto”, meaning they are a part of several collections, and could have been contributed to this collection from somewhere else. At the end of the day, the findings using this information are still valid for the purposes of this research project. They simply do not take into account who contributed the texts to the archive itself. I should have considered that other institutions could contribute to the University of Toronto’s collection, which caused this confusion.
+
+  
   	This project will contribute to scholarship about the scanned texts featured on the Internet Archive, creating a method template for digital humanities researchers to use in order to replicate a small-scale analysis with limited data. Anyone can pull two comparable sets from the Advanced Search API and compare them on size, date, type, and views, making this kind of project accessible and easily reproducible by people of varying technological backgrounds. Digital humanists, librarians, and archivists studying who shapes digital collections can adapt this method by changing the subject, language, or collection by simply editing the script’s settings block. This method teaches researchers what an archive’s shelves reveal before they read a single text. General users will also gain the warning that an item’s online presence reflects a library’s rules and a scanning project’s timing, not the importance of the work. 
 
-  <div class="grid2">
-    <div class="card">
-      <h3>Limits of the data</h3>
-      <ul class="clean">
-        <li><strong>“Doesn’t have” is relative.</strong> An item that is cataloged without the subject “French literature” or without a language lands in neither set, so a gap here means a gap in this slice of the archive.</li>
-        <li><strong>Views are a thin signal.</strong> The archive’s search field is called <code>downloads</code>; item pages call it views. It can’t say who the readers are, and it may include automated traffic.</li>
-        <li><strong>Time online matters.</strong> Items at U of T have been on the archive longer on average, so “views per year online” is the fairer comparison. It is a rough adjustment.</li>
-        <li><strong>Kinds of text are approximate.</strong> They come from subject headings, which reflect how each library cataloged the book.</li>
-        <li><strong>Same title, not necessarily same book.</strong> “Title also found on the other side” matches titles, so it can’t tell two scans of one edition from two editions.</li>
-        <li><strong>Snapshot.</strong> Counts were pulled on <span id="pulled"></span> and keep growing.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Open questions (prototype)</h3>
-      <ul class="clean">
-        <li>Do the <code>contributor</code> and <code>sponsor</code> fields confirm who supplied the items tagged University of Ottawa inside the U of T set?</li>
-        <li>Is the near-absence of post-1925 French literature at U of T down to copyright, to what was scanned, or both?</li>
-        <li>Why do eighteenth-century periodicals sit mostly outside Toronto’s holdings?</li>
-        <li>244 items from an earlier pull sat in the broader <code>toronto</code> collection but not in <code>university_of_toronto</code>. They are in neither set here. Where should they go?</li>
-      </ul>
-    </div>
-  </div>
   <h3 style="margin-top:28px">Sources</h3>
   <ul class="clean biblio">
     <li>Milligan, Ian, et al. “Content Selection and Curation for Web Archiving.” <em>Proceedings of the 16th ACM/IEEE-CS Joint Conference on Digital Libraries</em>, 2016.</li>
