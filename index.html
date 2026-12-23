@@ -229,7 +229,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;font
 <main id="top">
 
 <!-- ================= HERO ================= -->
-<!-- [EDIT TEXT] The words in this section are plain HTML below. Edit them freely and keep the <tags>. -->
+<!-- [EDIT TEXT] The words in this section are plain HTML below. -->
 <div class="hero">
   <div class="wrap">
     <span class="badge">Internet Archive Research Project</span>
@@ -245,17 +245,21 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;font
 </div>
 
 <!-- ================= THE IDEA ================= -->
-<!-- [EDIT TEXT] The words in this section are plain HTML below. Edit them freely and keep the <tags>. -->
+<!-- [EDIT TEXT] The words in this section are plain HTML below. -->
 <section id="idea"><div class="wrap">
   <div class="kicker">The idea</div>
   <h2>A collection is easiest to see from the outside</h2>
   <p class="lede">This website compares University of Toronto's collection of French Literature texts with French literature texts from other contributors. I chose the University of Toronto because it not only contains a large set that can be deconstructed into more detail, but also because I wanted to learn more about what my university has contributed to the Internet Archive, especially in comparison to other contributors of similar contents. This comparison is inspired by the fact that a collection can appear to be selective once observed next to another. This website shows which periods, kinds of texts, and authors the University of Toronto supplies to the archive, and which other information is only slightly featured or even not included at all. The following text explains the data and findings in order to better understand the context as well as results of this research.
-</p>
-  <!-- <p>Where does Toronto cover the ground thickly? Where does it leave gaps that other libraries fill? The project grew out of an earlier question, inspired by Ian Milligan and colleagues’ contrast between a gatekeeper-curated archive and one shaped by the crowd, about who decides what gets preserved. That question is still in the background. In the foreground is something simpler: what is, and isn’t, on Toronto’s shelf.</p>-->
+
+    
 The main topic of this research is to better understand what a single institution adds to the Internet Archive by observing the French literature texts contributed by the University of Toronto in comparison to French literature texts from other, non-institutional contributors. The website addresses what the university has, what it left out, and explores which content is used more by archive users. My first hypothesis is that the university’s content reflects institutional rules about what a research library keeps and scans, which does not reflect public interest or demand. My second hypothesis is that readers concentrate their attention on a few famously taught authors and would not tend to interact with anything else. If this second hypothesis held, it would marginalize women, people of colour, as well as queer authors. Since the metadata cannot name these authors, this website only addresses where the users’ attention is concentrated, or whether or not any attention is being given to the given texts.
-<div class="kicker">Methodology</div>
+</p>
+  <div class="kicker">Context</div>
+    <h2>Methodology</h2>
+
   Rather than analyzing the texts, the website analyzes the item metadata on the Internet Archive, which shows who holds scanned and used an item, all information the text cannot provide. While reading 5,723 books would say what French authors wrote, metadata says which of them the archive kept, when, and how often readers open them. I pulled both sets from the Internet Archive’s Advanced Search API with a Python script on November 30th 2026. <i>In plain terms, an API, which stands for Application Programming Interface, is a way to retrieve data from a website through your own program. My Python script sends the Internet Archive one specific question at a time, and the archive answers with a table. The script then saves that table as a CSV file, so that any program can open it.</i> Changing a few settings at the top of the script changes the question, so another subject, language, or collection is pulled the same way. Both sets I pulled from the Internet Archive are texts with subject “French literature” and language French, which were then used to create this website. The University of Toronto set has 1,286 items from the “university_of_toronto” collection. The second set has 4,437 items from every other collection excluding any tagged University of Toronto or Toronto partner libraries. The website derives four measures from these files. “Type” sorts items into periodicals, criticism and history, bibliography, or other works, using corresponding subject headings for clarity. “Views” is the archive’s all-time download count. “Views per year online” divides views by years since the item was added, so older uploads do not win by default. “Era” is the publication year, grouped by century. While creating the website contents, I cleaned and counted the two CSV files with pandas, a Python tool for working with tables. This involves fixing any inconsistent labels, including different spellings of the word “French,” and changing the reading the year from messy date fields. Counting meant totaling items and views for each set, finding medians (the middle value, which one viral item cannot distort), and sorting items into types by keyword. The results were embedded in a single web page, written in HTML, CSS, and JavaScript, so the charts run in any browser with no server and no software to install. Because the page and the CSV files are all included in the submission, anyone can check the numbers or rerun the pull with new settings.
-<div class="kicker">Scholarly context</div>
+    <h2>Scholarly context</h2>
+
   Web archives and digital libraries are shaped by selection, and the Internet Archive is no exception. Milligan argues that the “infinite archive” is not infinite since crawls and policies determine what enters it (Milligan 2016). AlSum et al. show the same idea about web archive coverage, which drastically varies depending on who sponsors the data collection process (AlSum et al. 2014). Milligan et al. frame this as a contest between gatekeepers and masses. Institutions may curate collections while crowds contribute what they actually care about (Milligan et al. 2016). I borrow this idea but in a more localized view: The University of Toronto is a gatekeeper and everything else has no single curator. Cook describes the archivist who fills the box, so the archive reflects its keeper (Cook, cited in Milligan 2016). Risam asks whose cultures digitization selects and whose it leaves out, discussing the effects of racial bias (Risam 2019). This research project rests on this web archiving scholarship and aims to uncover new information by analyzing this specific subunit of the Internet Archive.
 
 </div></section>
